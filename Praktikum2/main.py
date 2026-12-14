@@ -1,4 +1,4 @@
-from Praktikum2.src.interface.gui import start_interface
+from src.interface.gui import start_interface
 
 
 if __name__ == "__main__":

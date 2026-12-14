@@ -15,6 +15,7 @@ Karena algoritma ini bersifat iteratif, maka program ini dapat dibatasi jumlah i
 Perlu Python 3.15.1 atau versi terbaru. Untuk menjalankan program, gunakan perintah:
 
 ```
+# Di dalam direktori Praktikum2
 python main.py
 ```
 

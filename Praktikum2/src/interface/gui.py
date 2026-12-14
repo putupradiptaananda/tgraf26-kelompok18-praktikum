@@ -4,7 +4,7 @@ import math
 import tkinter as tk
 from tkinter import ttk
 
-from Praktikum2.src.algo.knightsTour import initKT
+from src.algo.knightsTour import initKT
 
 N = 8
 CELL = 60
